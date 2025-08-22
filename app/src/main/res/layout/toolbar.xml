@@ -3,13 +3,13 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:background="#673AB7"
-    android:elevation="10dp"
+    android:layout_height="?attr/actionBarSize"
+    android:id="@+id/toolbar"
+    android:background="@color/purple_700"
     app:title="@string/Operators"
+    app:titleTextColor="@color/white"
     app:titleMarginBottom="8dp"
     app:titleMarginTop="8dp"
-    app:titleTextAppearance="@style/TextAppearance.AppCompat.Medium"
-    app:titleTextColor="@color/white" >
+    app:titleTextAppearance="@style/TextAppearance.AppCompat.Medium">
 
 </androidx.appcompat.widget.Toolbar>
