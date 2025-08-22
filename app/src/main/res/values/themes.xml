@@ -1,0 +1,14 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Assmt02_tolentino" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <item name="colorPrimary">@color/indigo</item>
+        <item name = "colorPrimaryDark" >@color/purple</item>
+        <item name = "colorAccent">@color/blue</item>
+        <item name = "android:toolbarStyle">@color/black</item>
+
+    </style>
+
+    <style name="Theme.Assmt02_tolentino" parent="Base.Theme.Assmt02_tolentino" />
+</resources>

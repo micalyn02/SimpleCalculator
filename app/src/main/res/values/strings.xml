@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">assmt02_tolentino</string>
+    <string name="second_number">Second Number</string>
+    <string name="first_number">First Number</string>
+    <string name="result">Result</string>
+    <string name="add">ADD</string>
+    <string name="subtract">SUBTRACT</string>
+    <string name="multiply">MULTIPLY</string>
+    <string name="divide">DIVIDE</string>
+    <string name="Operators">Operators</string>
+</resources>
